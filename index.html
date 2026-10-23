@@ -5,11 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Page Title</title>
     <link rel="stylesheet" href="main.css" />
-  <style>
- * {
+    <style>
+      * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
+      }
+
+      @media screen and (min-width: 1024px) {
+        body {
+          margin: 0 400px;
+        }
       }
 
       body {
@@ -17,8 +23,6 @@
         color: #1f2937;
         font-family: Arial, sans-serif;
         font-size: 16px;
-        line-height: 
-        
       }
 
       .topo {
@@ -28,51 +32,112 @@
         margin-bottom: 10px;
         display: flex;
         justify-content: space-around;
-     display: flex;
+        display: flex;
         flex-direction: row;
         gap: 49px;
-        height:1px;
+        height: 1px;
         display: flex;
-        align-items:self-start;
-        justify-content:center;
+        align-items: self-start;
+        justify-content: center;
         border-radius: 10px;
       }
 
       .titulo-pagina {
-font-size: 12px;
-        font-weight:600;
+        font-size: 12px;
+        font-weight: 600;
         color: #000000;
         margin-bottom: 6px;
       }
 
-.conteudo {
-   width: 100px;
-        margin:  auto;
+      .conteudo {
+        width: 100px;
+        margin: auto;
         padding-bottom: 40px;
-}
-.subtopo{
-   font-size: 15px;
+      }
+      .subtopo {
+        font-size: 15px;
         color: #010102;
-        font-family: Iosevka Charon; arial;
+        font-family: Iosevka Charon;
         padding: 30px;
-}
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        justify-content: center;
+      }
 
-.hero{
-font-size: 1%;
+      .titulo-topo {
+        font-size: 35px;
+      }
+
+      .texto-normal {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      .icone {
+        display: flex;
+        justify-content: center;
+        gap: 19px;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .hero-imagem {
+        font-size: 1%;
         color: #010102;
-        font-family: Iosevka Charon; arial;
+        font-family: Iosevka Charon;
         padding: 1px;
+        justify-content: flex-st;
+      }
 
+      .meio {
+        margin: auto;
+        padding-bottom: 40px;
+      }
 
+      .no-meio {
+        font-size: 15px;
+        color: #010102;
+        font-family: Iosevka Charon;
+        padding: 30px;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        justify-content: end;
+      }
 
+      .texto-subtitulo {
+        font-family: Iosevka Charon;
+      }
 
-}
+      .texto-hero {
+        text-align: center;
+        margin-bottom: 10px;
+      }
 
-        
-        
-      
+      .texto-normal {
+        text-align: center;
+        margin-bottom: 10px;
+      }
 
-  </style>
+      .txt {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      .meio-imagem {
+        font-size: 1%;
+        color: #010102;
+        font-family: Iosevka Charon;
+        padding: 1px;
+        justify-content: flex-st;
+        display: flex;
+        justify-content: center;
+        gap: 19px;
+        display: flex;
+        flex-direction: row;
+      }
+    </style>
   </head>
   <body>
     <header class="topo">
@@ -84,145 +149,129 @@ font-size: 1%;
 
     <main class="Conteudo">
       <section class="subtopo">
-        <h1 class="titulo-topo">Geovanna de Sales</h1>
-        <p class="texto-normal">Cursando Programação e Design.</p>
+        <div>
+          <h1 class="titulo-topo">Geovanna de Sales</h1>
+          <p class="texto-normal">Cursando Programação e Design.</p>
 
-        <img class="hero-imagem" src="foto 1 de cima (1).png" />
+          <p class="hero-texto">
+            Cursando Programação e Design, Atualmente estou Trablhando com outra
+            aréa.
+          </p>
+
+          <div class="icone">
+            <img class="hero-imagem" src="./colinhacss/icone instagram.png" />
+            <img class="hero-imagem" src="./colinhacss/icone tik-tok.png" />
+            <img class="hero-imagem" src="./colinhacss/icone whatsapp.png" />
+          </div>
+        </div>
+        <img src="foto 1 de cima (1).png" alt="" />
       </section>
 
-      
-      <section class="hero">
-  
-        <p class="hero-texto">
-          Cursando Programação e Design, Atualmente estou Trablhando com outra
-          aréa.
-        </p>
+      <header class="meio">
+        <section class="no-meio">
+          <div>
+            <h1 class="texto-subtitulo">Sobre mim</h1>
+            <p class="texto-hero">minha apresentação</p>
 
-        <img class="hero-imagem" src="./colinhacss/icone instagram.png" />
-        <img class="hero-imagem" src="./colinhacss/icone tik-tok.png" />
-        <img class="hero-imagem" src="./colinhacss/icone whatsapp.png" />
-      </section>
-
-      <section class="meio" >
-      <header class="texto-meio">
-      <h1 classe="texto-subtitulo">Sobre mim</h1>
-      <p>minha apresentação</p>
-
-      <img class="meio-imagem" src="./colinhacss/Foto 2.png" />
-      <p class="texto-normal">
-        Tenho e volta dos meus 18 anos, ensino médio completo, atualmento
-        trabalho. Sou uma pessoa bem alegre e brincalhona mais sei ser
-        prestativa em mosmentos serios.
-      </p>
-
-      <p class="texto-normal">
-        Tenho em volta dos meus 18 anos, ensino médio completo, atualmente estou
-        trabalho. Sou uma pessoa bem alegre ee brincalhona mais sei ser
-        prestativa em momentos serios.
-      </p>
-      <p class="texto-normal">
-        Objetivos: Escrescer e me desenvolver ainda mais, fazer a faculadade que
-        eu quero ( gostaria de algo aver com dança mais caso eu n consiga ou
-        mude de ideia estou entre psicologia o odonto), conquistar um meio de
-        transporte (fazer a Caarteira e motorista e comprar um veículo).
-      </p>
-</header>
-</section>
+            <p class="texto-normal">
+              Tenho em volta dos meus 18 anos, ensino médio completo, atualmente
+              estou trabalho. Sou uma pessoa bem alegre ee brincalhona mais sei
+              ser prestativa em momentos serios.
+            </p>
+            <p class="txt-normal">
+              Objetivos: Escrescer e me desenvolver ainda mais, fazer a
+              faculadade que eu quero ( gostaria de algo aver com dança mais
+              caso eu n consiga ou mude de ideia estou entre psicologia o
+              odonto), conquistar um meio de transporte (fazer a Caarteira e
+              motorista e comprar um veículo).
+            </p>
+          </div>
+          <img
+            class="meio-imagem"
+            src="./colinhacss/Foto 2.png"
+            width="150px"
+            height="150px"
+          />
+        </section>
+      </header>
 
       <h1>Habiliadades</h1>
       <p>algumas coisas que sei fazer</p>
 
-    
       <article class="card">
-          <img
-        class="card-imagem"
-        src="./colinhacss/Habiliadade 1 teatro.png"/>
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-            Teatro</p>
+        <img class="card-imagem" src="./colinhacss/Habiliadade 1 teatro.png" />
 
-                  <img
-        class="card-imagem"
-        src="./colinhacss/icone de bateria.png">
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-               Bateria </p>
+        <div class="card-corpo">
+          <p class="card-texto">Teatro</p>
+        </div>
 
-                  <img
-        class="card-imagem"
-        src="/colinhacss/icone gisnasta.png">
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-               Ginastica R.</p>
+        <img class="card-imagem" src="./colinhacss/icone de bateria.png" />
 
+        <div class="card-corpo">
+          <p class="card-texto">Bateria</p>
+        </div>
 
-                  <img
-        class="card-imagem"
-        src="./colinhacss/icone pessoa e arvore.png">
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-             Arborize</p>
+        <img class="card-imagem" src="/colinhacss/icone gisnasta.png" />
 
-                   <img
-        class="card-imagem"
-        src="./colinhacss/icone computador.png">
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-            informatica Básica</p>
+        <div class="card-corpo">
+          <p class="card-texto">Ginastica R.</p>
+        </div>
 
-            
-                   <img
-        class="card-imagem"
-        src="./colinhacss/icone carregando .png">
-      
-          <div class="card-corpo">
-            <p class="card-texto">
-           Aprendo rápido as coisa</p>
-        
+        <img class="card-imagem" src="./colinhacss/icone pessoa e arvore.png" />
 
-      <p class="texto-normal">
-        Sou do tipo de pessoa que aprende as coisas com facilidade (praticando),
-        costumos levar coisas importantes bem serio e tento me adaptar a tudo o
-        mais rapido possível. Gosto (ou pelo menos gostava) de fazer teatro por
-        que e como se eu tivesse em outro mundo, um mundo magíco. A bateria, foi
-        um dos primeiros instrumentos que eu mais gostei de verdade e que eu
-        quis me dedicar ao maxímo. Gisnastica Ritmica, quando eu conheci o que
-        era eu me apaixonei, queria ir além de tudo, queria me tornar umas das
-        melhores, e assim eu fiz, me tornei umas das melhoes, ganhei muitas
-        medalha, e eu agradeço tudo isso a fundação jicred, por ter
-        próporcionado isso pra mim, juntamente com as aulas de arborize e
-        informatica que me ajudaram bastante princiopalmente em casa e na escola
-         com as plantas e trabalhos escolares.
-      </p>
+        <div class="card-corpo">
+          <p class="card-texto">Arborize</p>
+        </div>
 
-      
-      <h1 class="titulo-pagina">Contato</h1>
-      <p class="texto-normal">Apps de contato</p>
+        <img class="card-imagem" src="./colinhacss/icone computador.png" />
 
-      <h4 class="gmail">Salesgevanna87@gmail.com</h4>
-      <h4 class="contato">69 993355655</h4>
-      <h4 class="contato">geovanna_s_.</h4>
-</div>
-        </article>
+        <div class="card-corpo">
+          <p class="card-texto">informatica Básica</p>
+        </div>
+
+        <img class="card-imagem" src="./colinhacss/icone carregando .png" />
+
+        <div class="card-corpo">
+          <p class="card-texto">Aprendo rápido as coisa</p>
+
+          <p class="texto-normal">
+            Sou do tipo de pessoa que aprende as coisas com facilidade
+            (praticando), costumos levar coisas importantes bem serio e tento me
+            adaptar a tudo o mais rapido possível. Gosto (ou pelo menos gostava)
+            de fazer teatro por que e como se eu tivesse em outro mundo, um
+            mundo magíco. A bateria, foi um dos primeiros instrumentos que eu
+            mais gostei de verdade e que eu quis me dedicar ao maxímo.
+            Gisnastica Ritmica, quando eu conheci o que era eu me apaixonei,
+            queria ir além de tudo, queria me tornar umas das melhores, e assim
+            eu fiz, me tornei umas das melhoes, ganhei muitas medalha, e eu
+            agradeço tudo isso a fundação jicred, por ter próporcionado isso pra
+            mim, juntamente com as aulas de arborize e informatica que me
+            ajudaram bastante princiopalmente em casa e na escola com as plantas
+            e trabalhos escolares.
+          </p>
+
+          <h1 class="titulo-pagina">Contato</h1>
+          <p class="texto-normal">Apps de contato</p>
+
+          <h4 class="gmail">Salesgevanna87@gmail.com</h4>
+          <h4 class="contato">69 993355655</h4>
+          <h4 class="contato">geovanna_s_.</h4>
+        </div>
+      </article>
 
       <section class="secao-texto">
-      <img class="card-imagem"
-      src="./Frame 4.png" />
+        <img class="card-imagem" src="./Frame 4.png" />
 
-      <p class="final">Sobre</p>
-      <p class="final">Habilidades</p>
-      <p class="final">Projeto</p>
+        <p class="final">Sobre</p>
+        <p class="final">Habilidades</p>
+        <p class="final">Projeto</p>
 
-      <footer class="rodape">
-      <p class="rodape">&copy;geovannasales. Todos os direitos reservados</p>
-      </footer>
-    </section>
+        <footer class="rodape">
+          <p class="rodape">
+            &copy;geovannasales. Todos os direitos reservados
+          </p>
+        </footer>
+      </section>
     </main>
-
   </body>
 </html>
