@@ -137,6 +137,55 @@
         display: flex;
         flex-direction: row;
       }
+
+      .card {
+        padding: 30px;
+        margin-bottom: 30px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 100px;
+      }
+      .card-imagem {
+        font-size: 22px;
+        margin-bottom: 12px;
+        color: #111827;
+        display: flex;
+        justify-content: center;
+        gap: 19px;
+        display: flex;
+        flex-direction: row;
+
+        .icone {
+          display: flex;
+          justify-content: center;
+          gap: 19px;
+          display: flex;
+          flex-direction: row;
+        }
+        .card-texto {
+          background-color: rgb(133, 184, 250);
+          padding: 20px;
+
+          margin: 30px;
+        }
+      }
+      .card-corpo {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+
+        align-items: center;
+      }
+
+      .secao-texto {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+
+        align-items: center;
+      }
     </style>
   </head>
   <body>
@@ -199,65 +248,67 @@
       <p>algumas coisas que sei fazer</p>
 
       <article class="card">
-        <img class="card-imagem" src="./colinhacss/Habiliadade 1 teatro.png" />
+        <div>
+          <div class="card-corpo">
+            <img
+              class="card-imagem"
+              src="./colinhacss/Habiliadade 1 teatro.png"
+            />
+            <p class="card-texto">Teatro</p>
+          </div>
 
-        <div class="card-corpo">
-          <p class="card-texto">Teatro</p>
+          <div class="card-corpo">
+            <img class="card-imagem" src="./colinhacss/icone de bateria.png" />
+            <p class="card-texto">Bateria</p>
+          </div>
+
+          <div class="card-corpo">
+            <img class="card-imagem" src="/colinhacss/icone gisnasta.png" />
+            <p class="card-texto">Ginastica R.</p>
+          </div>
         </div>
+        <div>
+          <div class="card-corpo">
+            <img
+              class="card-imagem"
+              src="./colinhacss/icone pessoa e arvore.png"
+            />
+            <p class="card-texto">Arborize</p>
+          </div>
 
-        <img class="card-imagem" src="./colinhacss/icone de bateria.png" />
-
-        <div class="card-corpo">
-          <p class="card-texto">Bateria</p>
-        </div>
-
-        <img class="card-imagem" src="/colinhacss/icone gisnasta.png" />
-
-        <div class="card-corpo">
-          <p class="card-texto">Ginastica R.</p>
-        </div>
-
-        <img class="card-imagem" src="./colinhacss/icone pessoa e arvore.png" />
-
-        <div class="card-corpo">
-          <p class="card-texto">Arborize</p>
-        </div>
-
-        <img class="card-imagem" src="./colinhacss/icone computador.png" />
-
-        <div class="card-corpo">
-          <p class="card-texto">informatica Básica</p>
-        </div>
-
-        <img class="card-imagem" src="./colinhacss/icone carregando .png" />
-
-        <div class="card-corpo">
-          <p class="card-texto">Aprendo rápido as coisa</p>
-
-          <p class="texto-normal">
-            Sou do tipo de pessoa que aprende as coisas com facilidade
-            (praticando), costumos levar coisas importantes bem serio e tento me
-            adaptar a tudo o mais rapido possível. Gosto (ou pelo menos gostava)
-            de fazer teatro por que e como se eu tivesse em outro mundo, um
-            mundo magíco. A bateria, foi um dos primeiros instrumentos que eu
-            mais gostei de verdade e que eu quis me dedicar ao maxímo.
-            Gisnastica Ritmica, quando eu conheci o que era eu me apaixonei,
-            queria ir além de tudo, queria me tornar umas das melhores, e assim
-            eu fiz, me tornei umas das melhoes, ganhei muitas medalha, e eu
-            agradeço tudo isso a fundação jicred, por ter próporcionado isso pra
-            mim, juntamente com as aulas de arborize e informatica que me
-            ajudaram bastante princiopalmente em casa e na escola com as plantas
-            e trabalhos escolares.
-          </p>
-
-          <h1 class="titulo-pagina">Contato</h1>
-          <p class="texto-normal">Apps de contato</p>
-
-          <h4 class="gmail">Salesgevanna87@gmail.com</h4>
-          <h4 class="contato">69 993355655</h4>
-          <h4 class="contato">geovanna_s_.</h4>
+          <div class="card-corpo">
+            <img class="card-imagem" src="./colinhacss/icone computador.png" />
+            <p class="card-texto">informatica Básica</p>
+          </div>
         </div>
       </article>
+
+      <div class>
+        <p class="card-texto">Aprendo rápido as coisa</p>
+
+        <p class="texto-normal">
+          Sou do tipo de pessoa que aprende as coisas com facilidade
+          (praticando), costumos levar coisas importantes bem serio e tento me
+          adaptar a tudo o mais rapido possível. Gosto (ou pelo menos gostava)
+          de fazer teatro por que e como se eu tivesse em outro mundo, um mundo
+          magíco. A bateria, foi um dos primeiros instrumentos que eu mais
+          gostei de verdade e que eu quis me dedicar ao maxímo. Gisnastica
+          Ritmica, quando eu conheci o que era eu me apaixonei, queria ir além
+          de tudo, queria me tornar umas das melhores, e assim eu fiz, me tornei
+          umas das melhoes, ganhei muitas medalha, e eu agradeço tudo isso a
+          fundação jicred, por ter próporcionado isso pra mim, juntamente com as
+          aulas de arborize e informatica que me ajudaram bastante
+          princiopalmente em casa e na escola com as plantas e trabalhos
+          escolares.
+        </p>
+
+        <h1 class="titulo-pagina">Contato</h1>
+        <p class="texto-normal">Apps de contato</p>
+
+        <h4 class="gmail">Salesgevanna87@gmail.com</h4>
+        <h4 class="contato">69 993355655</h4>
+        <h4 class="contato">geovanna_s_.</h4>
+      </div>
 
       <section class="secao-texto">
         <img class="card-imagem" src="./Frame 4.png" />
@@ -265,6 +316,8 @@
         <p class="final">Sobre</p>
         <p class="final">Habilidades</p>
         <p class="final">Projeto</p>
+
+        <br />
 
         <footer class="rodape">
           <p class="rodape">
